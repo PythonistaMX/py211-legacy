@@ -1,4 +1,6 @@
-# py211 Aplicaciones avanzadas con Django
+# py211-legacy Aplicaciones avanzadas con Django
+
+> **Versión anterior.** Este repositorio conserva el curso anterior que usaba la clave py211. El curso vigente con esa clave es [py211 · Depuración, pruebas y TDD](https://github.com/PythonistaMX/py211).
 
 * Preparación del entorno.
 * Habilitación del proyecto.
